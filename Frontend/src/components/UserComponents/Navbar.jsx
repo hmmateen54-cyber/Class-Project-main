@@ -3,6 +3,7 @@ import React, { Fragment, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { Sheet, SheetContent, SheetHeader } from "../ui/sheet";
 import Logo from "../../assets/logo.png";
+import Button from "../MyComponents/Button";
 
 function Navbar() {
   const navLinks = [
@@ -43,14 +44,10 @@ function Navbar() {
         </div>
         <div className="flex space-x-4">
           <NavLink to="/auth/login">
-            <button className="hidden md:block bg-orange-700 hover:bg-orange-900 px-3 py-2 rounded text-white cursor-pointer">
-              Login
-            </button>
+            <Button>Login</Button>
           </NavLink>
           <NavLink to="/auth/signup">
-            <button className="hidden md:block bg-orange-700 hover:bg-orange-900 px-3 py-2 rounded text-white cursor-pointer">
-              Signup
-            </button>
+            <Button>Signup</Button>
           </NavLink>
           <button
             className="md:hidden bg-orange-700 px-3 py-2 rounded text-white cursor-pointer"

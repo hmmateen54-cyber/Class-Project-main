@@ -1,13 +1,16 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const router = require("./Routes/routes");
+const dotenv = require("dotenv");
 
-const Port = 3000;
+dotenv.config();
+
+const Port = process.env.PORT;
 
 const app = express();
 
 mongoose
-  .connect("mongodb://localhost:27017/classProject")
+  .connect(process.env.MONGODB_URI)
   .then(() => {
     console.log("Connected to MongoDB");
   })

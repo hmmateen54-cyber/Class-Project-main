@@ -1,7 +1,8 @@
 const express = require("express");
 const router = express.Router();
 
-const { userRegister } = require("../Controller/controller");
+const { userRegister, userLogin } = require("../Controller/controller");
 
 router.post("/register", userRegister);
+router.post("/login", userLogin);
 module.exports = router;

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 
 function Login() {
   const Inputs = [
@@ -57,6 +58,15 @@ function Login() {
                   />
                 </div>
               ))}
+            <p className="px-4 text-gray-600">
+              i don't have an account{" "}
+              <Link
+                to="/auth/signup"
+                className="underline font-bold text-black"
+              >
+                Signup
+              </Link>
+            </p>
             <div className="px-4">
               <button
                 className="bg-orange-900 w-16 px-2 py-2 text-white font-bold cursor-pointer mt-4 rounded"
